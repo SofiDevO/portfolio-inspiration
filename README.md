@@ -13,6 +13,7 @@
 | Aathif Zahir | ![aathifzahir-portfolio](https://aathifzahir.vercel.app/assets/og-image.jpg) | [aathifzahir.vercel.app](https://aathifzahir.vercel.app/) | None | React, Motion, Web3Forms                                |
 | Joey Zhao | ![banner](https://github.com/user-attachments/assets/3b484176-4720-40f0-b232-9d4b8a26ce3f) | [joeyzhao.cc](https://www.joeyzhao.cc) | [GitHub](https://github.com/joeymilano/portfolio.github.io) | HTML, CSS, JavaScript |
 | Yorben Vander Sleyen | ![yorben.me](https://yorben.me/assets/work/rime/cover.webp) | [yorben.me](https://yorben.me) | [GitHub](https://github.com/Yvsleyen00941/Yvsleyen00941.github.io) | HTML, CSS, JavaScript, Swift Showcases |
+| Ambuj Raj | ![ambujraj.com](https://www.ambujraj.com/opengraph-image) | [ambujraj.com](https://www.ambujraj.com) | None | Next.js, React, TypeScript |
 
 
 
