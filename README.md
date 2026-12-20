@@ -17,6 +17,7 @@
 | Egor Galiy | ![egor.digital](https://egor.digital/portrait-spin.jpg) | [egor.digital](https://egor.digital/) | None | Three.js, GSAP, JavaScript, Vercel |
 | Ashzaeen Fatmi Khan | ![ashzaeen.com](https://raw.githubusercontent.com/ashzaeen/portfolio-inspiration/add-ashzaeen-portfolio/assets/ashzaeen-portfolio.png) | [ashzaeen.com](https://www.ashzaeen.com) | [GitHub](https://github.com/ashzaeen/Dual-Portfolio-Site) | Next.js, React, Tailwind CSS, Framer Motion, D3 |
 | Korey Wang Tianru | ![korey2028-portfolio](https://korey2028.tech/assets/fitness-os-today.png) | [korey2028.tech](https://korey2028.tech) | [GitHub](https://github.com/korey2028-prog/portfolio) | HTML, CSS, JavaScript |
+| afrolino02 | ![afrolino02-portfolio](./public/screenshots/afrolino02-portfolio.webp) | [afrolino02.dev](https://afrolino02.dev/) | None | Astro, React, TypeScript, Sass, Tailwind CSS |
 
 
 
