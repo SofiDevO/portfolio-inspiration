@@ -44,6 +44,7 @@ Ensure that the image is compressed before adding it.
 
 ```markdown
 | SofiDev | ![sofidev-portfolio](Link to your screenshot) | [itssofi.dev](https://itssofi.dev/) | [GitHub](https://github.com/SofiDevO/sofidev-portfolio-astro) | Astro, Javascript, CSS, React |
+| Kartik Jain | ![jkartik.in](https://raw.githubusercontent.com/KartikJain14/portfolio-ideas/portfolio-screenshot/jkartik.png) | [jkartik.in](https://jkartik.in/) | [GitHub](https://github.com/KartikJain14/jkartik.in) | Astro, TypeScript, CSS |
 ```
 
 **Add a Screenshot**:
